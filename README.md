@@ -9,17 +9,17 @@ Example:
 Input:
 
 ```
-battle royale
+I want to play a game with open world and zombie
 ```
 
 Output:
 
 ```
-PUBG
-Apex Legends
-Fortnite
-Warzone
-Realm Royale
+Walking Zombie 2
+ZomDay
+Unturned
+Night of the Dead
+No More Room in Hell
 ```
 
 ---
